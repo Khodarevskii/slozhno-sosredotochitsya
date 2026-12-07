@@ -1,1 +1,26 @@
-https://github.com/Khodarevskii/slozhno-sosredotochitsya.git
+# Сложно сосредоточиться
+
+Адаптивный лендинг о концентрации внимания: почему мы отвлекаемся и что с этим делать. Три темы оформления и аккуратная типографика.
+
+**Демо:** [khodarevskii.github.io/slozhno-sosredotochitsya](https://khodarevskii.github.io/slozhno-sosredotochitsya/)
+
+## Возможности
+
+- Темы: светлая, тёмная и авто (по настройкам системы) — переключение в один клик
+- Адаптив: мобильные, планшеты, десктоп
+- CSS-переменные для управления темами
+- Декоративные элементы и состояния интерфейса без изображений — чистый CSS
+
+## Стек
+
+- HTML, CSS (custom properties, media queries)
+- JavaScript (переключение тем)
+- БЭМ
+
+## Запуск
+
+Статический сайт — откройте `index.html` или:
+
+```bash
+npx serve .
+```
